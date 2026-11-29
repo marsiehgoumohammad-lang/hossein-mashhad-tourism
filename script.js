@@ -5,7 +5,7 @@ const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent
 
 function loadArabicFontsNonBlocking() {
   const fontStylesheet = "https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap";
-  if (document.querySelector('link[data-arabic-fonts="true"]')) return;
+  if (document.querySelector('link[data-arabic-fonts="true"], link[rel="stylesheet"][href*="fonts.googleapis.com/css2"]')) return;
 
   const googleFonts = document.createElement("link");
   googleFonts.rel = "preconnect";
