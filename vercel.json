@@ -5,532 +5,532 @@
     {
       "source": "/about-hussein.html",
       "destination": "/about-hussein",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/accommodation-near-shrine.html",
       "destination": "/hotels-near-shrine-comparison",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/almas-hotel-mashhad.html",
       "destination": "/almas-hotel-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/arabic-driver-guide-mashhad.html",
       "destination": "/arabic-driver-guide-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/best-time-to-visit-mashhad.html",
       "destination": "/best-time-to-visit-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog.html",
       "destination": "/blog",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/boshra-arman-apartments-mashhad.html",
       "destination": "/boshra-arman-apartments-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/budget-and-luxury-hotels-mashhad.html",
       "destination": "/hotels-near-shrine-comparison",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/cancer-treatment-mashhad.html",
       "destination": "/cancer-treatment-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/cardiac-surgery-mashhad.html",
       "destination": "/cardiac-surgery-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/darvishi-hotel-mashhad.html",
       "destination": "/darvishi-hotel-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/day-trips-from-mashhad.html",
       "destination": "/day-trips-from-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/dentistry-mashhad.html",
       "destination": "/dentistry-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/digestive-diseases-mashhad.html",
       "destination": "/digestive-diseases-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/flight-delay-and-travel-changes.html",
       "destination": "/flight-delay-and-travel-changes",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/ghasr-talaei-hotel-mashhad.html",
       "destination": "/ghasr-talaei-hotel-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guide-ziyarah-imam-reza.html",
       "destination": "/guide-ziyarah-imam-reza",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/hair-transplant-mashhad.html",
       "destination": "/hair-transplant-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/health-tourism.html",
       "destination": "/health-tourism",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/hospitals-mashhad.html",
       "destination": "/hospitals-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/hotels-mashhad-streets.html",
       "destination": "/hotels-near-shrine-comparison",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/honeymoon-couples-mashhad.html",
       "destination": "/honeymoon-couples-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/hotels-near-shrine-comparison.html",
       "destination": "/hotels-near-shrine-comparison",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/imam-reza-shrine-gates-guide.html",
       "destination": "/imam-reza-shrine-gates-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/imam-reza-shrine-tour-courtyards.html",
       "destination": "/imam-reza-shrine-tour-courtyards",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/index.html",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/infertility-treatment-mashhad.html",
       "destination": "/infertility-treatment-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/iran-souvenirs-customs-guide.html",
       "destination": "/iran-souvenirs-customs-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/iran-travel-insurance-guide.html",
       "destination": "/iran-travel-insurance-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/iran-visa-requirements-arab-travelers.html",
       "destination": "/iran-visa-requirements-arab-travelers",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/iraq-to-mashhad-overland.html",
       "destination": "/iraq-to-mashhad-overland",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/ivf-centers-mashhad.html",
       "destination": "/ivf-centers-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/jawad-al-aimma-heart-hospital-mashhad.html",
       "destination": "/jawad-al-aimma-heart-hospital-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/khatam-al-anbia-eye-hospital-mashhad.html",
       "destination": "/khatam-al-anbia-eye-hospital-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/kidney-urology-mashhad.html",
       "destination": "/kidney-urology-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/madinat-al-reza-hotel-mashhad.html",
       "destination": "/madinat-al-reza-hotel-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-3-day-itinerary.html",
       "destination": "/mashhad-3-day-itinerary",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-accessibility-elderly.html",
       "destination": "/mashhad-accessibility-elderly",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-airport-to-shrine.html",
       "destination": "/mashhad-airport-to-shrine",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-apartment-rental-guide.html",
       "destination": "/mashhad-apartment-rental-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-family-travel.html",
       "destination": "/mashhad-family-travel",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-food-shopping-souvenirs.html",
       "destination": "/mashhad-local-food-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-from-bahrain.html",
       "destination": "/mashhad-from-gulf",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-from-gulf.html",
       "destination": "/mashhad-from-gulf",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-from-iraq.html",
       "destination": "/mashhad-from-iraq",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-from-kuwait.html",
       "destination": "/mashhad-from-gulf",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-from-lebanon.html",
       "destination": "/mashhad-from-lebanon",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-holy-city.html",
       "destination": "/mashhad-holy-city",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-in-winter.html",
       "destination": "/mashhad-in-winter",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-local-food-guide.html",
       "destination": "/mashhad-local-food-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-markets-shopping-guide.html",
       "destination": "/mashhad-markets-shopping-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-museums-and-cultural-places.html",
       "destination": "/mashhad-museums-and-cultural-places",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-packing-checklist.html",
       "destination": "/mashhad-packing-checklist",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-parks-hiking-guide.html",
       "destination": "/mashhad-parks-hiking-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-pilgrimage-etiquette.html",
       "destination": "/mashhad-pilgrimage-etiquette",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-restaurants-shashlik-guide.html",
       "destination": "/mashhad-restaurants-shashlik-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-shopping-malls-waterparks.html",
       "destination": "/mashhad-shopping-malls-waterparks",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-trip-cost.html",
       "destination": "/mashhad-trip-cost",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-trusted-representative-escrow-guide.html",
       "destination": "/mashhad-trusted-representative-escrow-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-waterparks-guide.html",
       "destination": "/mashhad-waterparks-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-with-kids.html",
       "destination": "/mashhad-family-travel",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/medical-travel-documents.html",
       "destination": "/medical-travel-documents",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/medical-travel-mashhad.html",
       "destination": "/health-tourism",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/money-and-payments-in-iran.html",
       "destination": "/money-and-payments-in-iran",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/neurosurgery-mashhad.html",
       "destination": "/neurosurgery-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/online-medical-consultation-iran.html",
       "destination": "/online-medical-consultation-iran",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/ophthalmology-mashhad.html",
       "destination": "/ophthalmology-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/orthopedic-surgery-mashhad.html",
       "destination": "/orthopedic-surgery-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/persian-phrases-for-arab-travelers.html",
       "destination": "/persian-phrases-for-arab-travelers",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/plastic-surgery-mashhad.html",
       "destination": "/plastic-surgery-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/public-transport-in-mashhad.html",
       "destination": "/transport-around-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/qaenat-saffron-mashhad-guide.html",
       "destination": "/qaenat-saffron-mashhad-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/qaenat-zereshk-barberry-mashhad-guide.html",
       "destination": "/qaenat-zereshk-barberry-mashhad-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/qasr-hotel-mashhad.html",
       "destination": "/qasr-hotel-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/qom-pilgrimage-guide.html",
       "destination": "/qom-pilgrimage-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/razavi-hospital-mashhad.html",
       "destination": "/razavi-hospital-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/religious-season-crowds-mashhad.html",
       "destination": "/religious-season-crowds-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/religious-visit-during-treatment.html",
       "destination": "/religious-visit-during-treatment",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/restaurants-near-imam-reza-shrine.html",
       "destination": "/mashhad-local-food-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/rhinoplasty-mashhad.html",
       "destination": "/rhinoplasty-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/samples.html",
       "destination": "/samples",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/services.html",
       "destination": "/services",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/sim-card-and-internet-in-iran.html",
       "destination": "/sim-card-and-internet-in-iran",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/solo-youth-travel-mashhad.html",
       "destination": "/solo-youth-travel-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/temporary-marriage-iran-legal-guide.html",
       "destination": "/temporary-marriage-iran-legal-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/testimonials.html",
       "destination": "/testimonials",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/things-to-do-in-mashhad.html",
       "destination": "/things-to-do-in-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/torghabeh-shandiz-villages-mashhad.html",
       "destination": "/torghabeh-shandiz-villages-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/transport-around-mashhad.html",
       "destination": "/transport-around-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/accommodation-near-shrine",
       "destination": "/hotels-near-shrine-comparison",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/budget-and-luxury-hotels-mashhad",
       "destination": "/hotels-near-shrine-comparison",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/hotels-mashhad-streets",
       "destination": "/hotels-near-shrine-comparison",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-food-shopping-souvenirs",
       "destination": "/mashhad-local-food-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-from-bahrain",
       "destination": "/mashhad-from-gulf",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-from-kuwait",
       "destination": "/mashhad-from-gulf",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/mashhad-with-kids",
       "destination": "/mashhad-family-travel",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/medical-travel-mashhad",
       "destination": "/health-tourism",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/public-transport-in-mashhad",
       "destination": "/transport-around-mashhad",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/restaurants-near-imam-reza-shrine",
       "destination": "/mashhad-local-food-guide",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/iranian-tourist-bank-card.html",
       "destination": "/iranian-tourist-bank-card",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/how-to-get-iranian-bank-card.html",
       "destination": "/how-to-get-iranian-bank-card",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/why-visa-mastercard-dont-work-in-iran.html",
       "destination": "/why-visa-mastercard-dont-work-in-iran",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/iranian-sim-card-in-your-name.html",
       "destination": "/iranian-sim-card-in-your-name",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/register-iran-sim-with-passport.html",
       "destination": "/register-iran-sim-with-passport",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tourist-card-for-iraq-visitors.html",
       "destination": "/tourist-card-for-iraq-visitors",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/gulf-visitor-card-and-sim.html",
       "destination": "/gulf-visitor-card-and-sim",
-      "permanent": true
+      "statusCode": 301
     }
   ],
   "headers": [
