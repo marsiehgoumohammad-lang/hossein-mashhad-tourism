@@ -573,7 +573,7 @@ button:focus-visible {
 .hub-arrow {
   font-size: 0.8rem;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--primary);
 }
 .hub-card-blog {
   border-color: var(--primary);
@@ -611,7 +611,7 @@ button:focus-visible {
   margin-top: 10px;
   font-size: 0.78rem;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--primary);
 }
 .service-card {
   text-decoration: none;
