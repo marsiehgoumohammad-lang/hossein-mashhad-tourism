@@ -9,6 +9,7 @@
   --primary-dark: #072A20;
   --gold: #C9A227;
   --gold-light: #E8D48B;
+  --gold-text: #765B12;
   --cream: #F8F5F0;
   --cream-dark: #F0EBE3;
   --white: #FFFFFF;
@@ -18,8 +19,8 @@
   --shadow: 0 8px 30px rgba(11, 61, 46, 0.08);
   --radius: 16px;
   --radius-sm: 12px;
-  --font-naskh: 'Noto Naskh Arabic', Georgia, serif;
-  --font-sans: 'Noto Sans Arabic', Tahoma, sans-serif;
+  --font-naskh: system-ui, "Noto Naskh Arabic", Georgia, serif;
+  --font-sans: system-ui, "Noto Sans Arabic", Tahoma, sans-serif;
   --header-h: 60px;
   --bottom-nav-h: 68px;
   --safe-bottom: env(safe-area-inset-bottom, 0px);
@@ -27,7 +28,7 @@
   --line: #E8E0D5;
   --deep: #0B3D2E;
   --max: 1100px;
-  --gold-dark: #9a742d;
+  --gold-dark: #765B12;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -76,7 +77,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
   z-index: 50;
   height: var(--header-h);
   background: rgba(248, 245, 240, 0.96);
-  backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
 .header-inner {
@@ -111,7 +111,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   height: 44px;
   display: grid;
   place-items: center;
-  background: #25D366;
+  background: #117A3B;
   color: white;
   border-radius: 50%;
   transition: transform 0.2s;
@@ -182,6 +182,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
   max-width: 34ch;
 }
 
+
+/* Keep expandable summary text readable over dark hero imagery without runtime style injection. */
+.hero .quick-answer { background: rgba(5,15,23,.82); border-color: rgba(255,255,255,.48); border-inline-start-color: #fff; color: #fff; }
+.hero .quick-answer h2, .hero .quick-answer p { color: #fff !important; }
+.hero .quick-answer h2 { font-weight: 800; }
+
 /* ---------- Buttons ---------- */
 .btn {
   display: inline-flex;
@@ -214,11 +220,11 @@ button, a { -webkit-tap-highlight-color: transparent; }
   border: 2px solid var(--primary);
 }
 .btn-whatsapp {
-  background: #25D366;
+  background: #117A3B;
   color: white;
   width: 100%;
   max-width: 360px;
-  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.3);
+  box-shadow: 0 8px 24px rgba(17, 122, 59, 0.3);
 }
 
 /* ---------- Trust Strip ---------- */
@@ -351,7 +357,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .about-label {
   font-size: 0.8rem;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--gold-text);
   text-transform: uppercase;
   letter-spacing: 0.06em;
   margin: 0 0 4px;
@@ -400,7 +406,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   box-shadow: var(--shadow);
 }
 .stars {
-  color: var(--gold);
+  color: var(--gold-text);
   font-size: 0.85rem;
   line-height: 1.2;
   letter-spacing: 2px;
@@ -488,13 +494,13 @@ button, a { -webkit-tap-highlight-color: transparent; }
   color: var(--primary);
 }
 .nav-wa {
-  color: #25D366 !important;
+  color: #117A3B !important;
 }
 
 /* ---------- Focus & A11y ---------- */
 a:focus-visible,
 button:focus-visible {
-  outline: 3px solid var(--gold);
+  outline: 3px solid var(--gold-text);
   outline-offset: 3px;
   border-radius: 8px;
 }
@@ -693,7 +699,7 @@ button:focus-visible {
   margin: 0 0 6px;
   font-size: 0.8rem;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--gold-text);
   letter-spacing: 0.04em;
 }
 .blog-hero h1 {
@@ -779,7 +785,7 @@ button:focus-visible {
   line-height: 1.45;
 }
 .cl-arrow {
-  color: var(--gold);
+  color: var(--gold-text);
   font-size: 1rem;
   flex-shrink: 0;
 }
@@ -897,7 +903,7 @@ body:not(.home-page):not(.blog-index-page) {
   background: var(--cream-dark);
 }
 .menu-whatsapp {
-  color: #128C7E !important;
+  color: #075E54 !important;
   font-weight: 700 !important;
 }
 @media (min-width: 900px) {
@@ -1080,7 +1086,7 @@ article ul, article ol {
   gap: 8px;
   min-height: 48px;
   padding: 12px 18px;
-  background: #25D366;
+  background: #117A3B;
   color: #fff !important;
   font-weight: 700;
   border-radius: 999px;
@@ -1490,11 +1496,11 @@ footer .footer-nav a span {
   min-height: 48px;
   padding: 12px 20px;
   border-radius: 12px;
-  background: #128C7E;
+  background: #075E54;
   color: #fff !important;
   font-weight: 700;
   font-size: 0.96rem;
-  box-shadow: 0 4px 14px rgba(18, 140, 126, 0.22);
+  box-shadow: 0 4px 14px rgba(7, 94, 84, 0.22);
   transition: background 0.18s, transform 0.15s;
 }
 .qasr-wa-btn:hover {
@@ -1663,14 +1669,14 @@ footer .footer-nav a span {
   color: rgba(255, 255, 255, 0.94);
 }
 .qasr-wa-box .qasr-wa-btn {
-  background: #25D366;
-  color: #06281e !important;
+  background: #117A3B;
+  color: #fff !important;
   font-size: 1rem;
   width: 100%;
   max-width: 420px;
 }
 .qasr-wa-box .qasr-wa-btn:hover {
-  background: #20bd5a;
+  background: #0F6F38;
 }
 
 /* ---------- Utility & Pathways (replaces inline styles) ---------- */
@@ -1980,7 +1986,7 @@ table, .price-table {
   border-color: var(--gold);
 }
 .social-links a:focus-visible {
-  outline: 3px solid var(--gold);
+  outline: 3px solid var(--gold-text);
   outline-offset: 3px;
   border-radius: 10px;
 }
