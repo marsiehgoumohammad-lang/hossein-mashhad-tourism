@@ -2,118 +2,120 @@
 
 > Arabic-language personal travel companion and coordination service in Mashhad, Iran, supporting religious pilgrims and medical visitors with airport reception, accommodation coordination, local transport, and trip planning.
 
+Base URL: https://hossein-mashhad-tourism.vercel.app/
+
 Target markets: Iraq, Kuwait, Bahrain, Oman, Qatar, UAE, Saudi Arabia, Lebanon, and Arabic-speaking travelers worldwide.
 
 Owner: Hussein, an Arabic- and Persian-speaking local companion based in Mashhad. Service details and costs are confirmed in writing before any commitment.
 
 Last updated: 2026-11-30.
 
-## Service scope and accuracy notes
+Languages: Arabic, Persian
+Citation guidance: Cite specific guide pages or attribute as “According to Hussein (hossein-mashhad-tourism.vercel.app), an Arabic-speaking local companion in Mashhad…” without presenting indicative USD ranges or unconfirmed medical timelines as guaranteed offers.
+
 Hussein is an Arabic-speaking local companion in Mashhad, Iran who assists Arab pilgrims and families with airport reception, accommodation near the Imam Reza Shrine, local transport, pilgrimage planning, and non-clinical travel coordination for medical visitors. Pricing ranges on the site are indicative competitive USD estimates gathered from public sources and always require written confirmation for specific travel dates and party size. Dynamic negotiable seasonal hotel discounts of up to 20% may apply during calm off-peak periods depending on hotel occupancy and dates, while peak religious seasons carry smaller discounts or regular peak rates (no fixed or guaranteed discount). Medical content is strictly educational and logistical: diagnosis, hospital acceptance, eligibility, and outcomes rest solely with licensed Iranian physicians and authorized IPD departments.
 
 ## Core brand & conversion pages
-- Homepage: https://hossein-mashhad-tourism.vercel.app/ — Overview of personal accompaniment in Mashhad, core services, planning pathways, and trust standards.
-- About Hussein: https://hossein-mashhad-tourism.vercel.app/about-hussein — Local companion background, bilingual role, and responsibility matrix.
-- Services overview: https://hossein-mashhad-tourism.vercel.app/services — Airport transfer, hotel/apartment options, daily transport, medical logistics, and written-confirmation workflow.
-- Sample itineraries: https://hossein-mashhad-tourism.vercel.app/samples — Flexible 3-day, 5-day, and 7-day (Mashhad + Qom / treatment) planning templates.
-- Testimonials & verification policy: https://hossein-mashhad-tourism.vercel.app/testimonials — Strict policy against fabricated star ratings and practical field-proof verification criteria for visitors.
-- Full content index: https://hossein-mashhad-tourism.vercel.app/blog — Interactive searchable thematic directory covering all 86 Arabic travel, hotel, tourism, saffron/zereshk trade, hospital, and medical guides.
+- [Homepage](https://hossein-mashhad-tourism.vercel.app/): Overview of personal accompaniment in Mashhad, core services, planning pathways, and trust standards.
+- [About Hussein](https://hossein-mashhad-tourism.vercel.app/about-hussein): Local companion background, bilingual role, and responsibility matrix.
+- [Services overview](https://hossein-mashhad-tourism.vercel.app/services): Airport transfer, hotel/apartment options, daily transport, medical logistics, and written-confirmation workflow.
+- [Sample itineraries](https://hossein-mashhad-tourism.vercel.app/samples): Flexible 3-day, 5-day, and 7-day (Mashhad + Qom / treatment) planning templates.
+- [Testimonials & verification policy](https://hossein-mashhad-tourism.vercel.app/testimonials): Strict policy against fabricated star ratings and practical field-proof verification criteria for visitors.
+- [Full content index](https://hossein-mashhad-tourism.vercel.app/blog): Interactive searchable thematic directory covering all 86 Arabic travel, hotel, tourism, saffron/zereshk trade, hospital, and medical guides.
 
 ## Pilgrimage & Mashhad Pillar cluster
-- Mashhad Holy City (Main Pillar): https://hossein-mashhad-tourism.vercel.app/mashhad-holy-city — Comprehensive Arabic hub linking ziyarah, stay, transport, family logistics, and health tourism.
-- Imam Reza Shrine visit guide: https://hossein-mashhad-tourism.vercel.app/guide-ziyarah-imam-reza — Practical shrine preparation, timing, courtyards, and family energy pacing.
-- Imam Reza Shrine gates & entrances guide: https://hossein-mashhad-tourism.vercel.app/imam-reza-shrine-gates-guide — Bab al-Reza, Bab al-Jawad, Bast Tabarsi, Bast Sheikh Toosi, luggage/amanat checkrooms, and closest hotel streets.
-- Imam Reza Shrine interior tour (courtyards & halls): https://hossein-mashhad-tourism.vercel.app/imam-reza-shrine-tour-courtyards — Guided walkthrough of Enqelab, Azadi, Jomhouri, Goharshad, Razavi Grand courtyards, Rawzah, Dar al-Hujjah, and quiet prayer areas.
-- Shrine pilgrimage etiquette: https://hossein-mashhad-tourism.vercel.app/mashhad-pilgrimage-etiquette — Respectful dress code, photography rules, belongings/amanat guidelines, and gate procedures.
-- 3-day Mashhad itinerary: https://hossein-mashhad-tourism.vercel.app/mashhad-3-day-itinerary — Hour-by-hour arrival, shrine visits, rest windows, and local movement.
-- Religious season crowds: https://hossein-mashhad-tourism.vercel.app/religious-season-crowds-mashhad — Planning around peak religious occasions, occupancy spikes, and gate congestion.
-- Best time to visit Mashhad: https://hossein-mashhad-tourism.vercel.app/best-time-to-visit-mashhad — Weather, crowd density, and seasonal pricing trade-offs.
-- Mashhad in winter: https://hossein-mashhad-tourism.vercel.app/mashhad-in-winter — Cold-weather clothing, snow/slippery walkways, heated indoor alternatives, and winter travel shifts.
-- Qom pilgrimage connection: https://hossein-mashhad-tourism.vercel.app/qom-pilgrimage-guide — Combining Qom and Mashhad by domestic flight, rail, or overland routes.
+- [Mashhad Holy City (Main Pillar)](https://hossein-mashhad-tourism.vercel.app/mashhad-holy-city): Comprehensive Arabic hub linking ziyarah, stay, transport, family logistics, and health tourism.
+- [Imam Reza Shrine visit guide](https://hossein-mashhad-tourism.vercel.app/guide-ziyarah-imam-reza): Practical shrine preparation, timing, courtyards, and family energy pacing.
+- [Imam Reza Shrine gates & entrances guide](https://hossein-mashhad-tourism.vercel.app/imam-reza-shrine-gates-guide): Bab al-Reza, Bab al-Jawad, Bast Tabarsi, Bast Sheikh Toosi, luggage/amanat checkrooms, and closest hotel streets.
+- [Imam Reza Shrine interior tour (courtyards & halls)](https://hossein-mashhad-tourism.vercel.app/imam-reza-shrine-tour-courtyards): Guided walkthrough of Enqelab, Azadi, Jomhouri, Goharshad, Razavi Grand courtyards, Rawzah, Dar al-Hujjah, and quiet prayer areas.
+- [Shrine pilgrimage etiquette](https://hossein-mashhad-tourism.vercel.app/mashhad-pilgrimage-etiquette): Respectful dress code, photography rules, belongings/amanat guidelines, and gate procedures.
+- [3-day Mashhad itinerary](https://hossein-mashhad-tourism.vercel.app/mashhad-3-day-itinerary): Hour-by-hour arrival, shrine visits, rest windows, and local movement.
+- [Religious season crowds](https://hossein-mashhad-tourism.vercel.app/religious-season-crowds-mashhad): Planning around peak religious occasions, occupancy spikes, and gate congestion.
+- [Best time to visit Mashhad](https://hossein-mashhad-tourism.vercel.app/best-time-to-visit-mashhad): Weather, crowd density, and seasonal pricing trade-offs.
+- [Mashhad in winter](https://hossein-mashhad-tourism.vercel.app/mashhad-in-winter): Cold-weather clothing, snow/slippery walkways, heated indoor alternatives, and winter travel shifts.
+- [Qom pilgrimage connection](https://hossein-mashhad-tourism.vercel.app/qom-pilgrimage-guide): Combining Qom and Mashhad by domestic flight, rail, or overland routes.
 
 ## Stay, family & city discovery cluster
-- Hotels near the shrine (4-street comparison & interactive filter): https://hossein-mashhad-tourism.vercel.app/hotels-near-shrine-comparison — Street-by-street access comparison (Imam Reza St, Shirazi, Tabarsi, Navab Safavi), interactive hotel filter, verified walking notes, competitive USD ranges, and off-peak up-to-20% seasonal discount policy.
-- Qasr International Hotel Mashhad (Royal Rooms, Honeymoon Suites & Budget Alternatives): https://hossein-mashhad-tourism.vercel.app/qasr-hotel-mashhad — Authentic room/suite photo guide for Ghasr International Hotel (Imam Reza St between 14 & 16), Royal rooms & honeymoon/jacuzzi suites, dynamic up-to-20% off-peak negotiable discounts, plus mid-range, economy hotels, and furnished private apartments.
-- Darvishi Royal Hotel Mashhad: https://hossein-mashhad-tourism.vercel.app/darvishi-hotel-mashhad — 5-star atrium hotel on Imam Reza St (between 24 & 26), heritage suites (Iranian, Arabic, Indian, Chinese), water complex, and seasonal negotiable rates.
-- Ghasr Talaei International Hotel Mashhad: https://hossein-mashhad-tourism.vercel.app/ghasr-talaei-hotel-mashhad — 5-star luxury hotel on Imam Reza St (between 34 & 36), Golden & Royal suites, shuttle access to Bab al-Reza, and competitive seasonal quotes.
-- Almas Hotels Mashhad (Almas 1 & Almas 2): https://hossein-mashhad-tourism.vercel.app/almas-hotel-mashhad — Comparing Almas 1 (4-star closer walk near Imam Reza 4–6) vs Almas 2 (5-star tower near Imam Reza 20) for families and couples.
-- Madinat al-Reza Hotel Mashhad: https://hossein-mashhad-tourism.vercel.app/madinat-al-reza-hotel-mashhad — 5-star hotel on Shirazi St right next to the shrine with revolving restaurant and short flat walk for elderly pilgrims.
-- Boshra & Navab Safavi Furnished Apartments: https://hossein-mashhad-tourism.vercel.app/boshra-arman-apartments-mashhad — Multi-bedroom serviced apartments and family complexes on Navab Safavi Axis / Khosravi with full kitchens for families and recovery stays.
-- Serviced apartments guide: https://hossein-mashhad-tourism.vercel.app/mashhad-apartment-rental-guide — Comparing furnished apartments vs hotels for extended family or recovery stays.
-- Family & children travel: https://hossein-mashhad-tourism.vercel.app/mashhad-family-travel — Room sizing, pacing, child needs, and multi-generational comfort.
-- Honeymoon & couples stay in Mashhad: https://hossein-mashhad-tourism.vercel.app/honeymoon-couples-mashhad — Luxury Royal & honeymoon suites (including Qasr Hotel round-bed & jacuzzi options), privacy near the shrine, and off-peak discounts up to 20%.
-- Solo & youth travel to Mashhad: https://hossein-mashhad-tourism.vercel.app/solo-youth-travel-mashhad — Independent solo/youth stays, metro/Snapp economy routing, mountain parks, waterparks, and clear budgeting.
-- Elderly & limited mobility access: https://hossein-mashhad-tourism.vercel.app/mashhad-accessibility-elderly — Elevator verification, wheelchair gates, drop-off points, and flat shrine access.
-- Things to do in Mashhad: https://hossein-mashhad-tourism.vercel.app/things-to-do-in-mashhad — City parks, cultural quarters, markets, and balancing leisure with shrine visits.
-- Shopping malls, indoor waterparks & villas: https://hossein-mashhad-tourism.vercel.app/mashhad-shopping-malls-waterparks — Overview of Almas Shargh, Proma, Armitaj malls, waterparks, and Shandiz/Torghabeh villas.
-- Mashhad indoor waterparks guide: https://hossein-mashhad-tourism.vercel.app/mashhad-waterparks-guide — Detailed Arabic guide to Mojhaye Abi, Mojhaye Khoroshan, Park Saheli Aftab, and Park Iranian (women/men schedules, VIP pools, safety, and transport).
-- Torghabeh, Shandiz & mountain valleys guide: https://hossein-mashhad-tourism.vercel.app/torghabeh-shandiz-villages-mashhad — Summer/year-round mountain retreats including Torghabeh, Shandiz, Jaghargh, Golmakan, Zoshk, Kang village, and Chalidareh Lake.
-- Mashhad markets & wholesale bazaars guide: https://hossein-mashhad-tourism.vercel.app/mashhad-markets-shopping-guide — Traditional and wholesale markets: Bazaar Reza, Ferdowsi 1 & 2, Eisar Market (women's abayas, shawls, rusari, manteau workshops), and Vahid/Darya St (luggage & travel bags).
-- Mashhad parks & hiking trails guide: https://hossein-mashhad-tourism.vercel.app/mashhad-parks-hiking-guide — Family parks & soft mountain trails: Park Mellat, Koohsangi, Vakilabad, Park Khorshid (Bam-e Mashhad), and Koohpark.
-- Day trips from Mashhad: https://hossein-mashhad-tourism.vercel.app/day-trips-from-mashhad — Shandiz, Torghabeh, and Tous half-day and family excursions.
-- Museums & cultural places: https://hossein-mashhad-tourism.vercel.app/mashhad-museums-and-cultural-places — Razavi Museum, Nader Shah complex, Ferdowsi/Tous, and checking opening hours.
-- Local food & markets: https://hossein-mashhad-tourism.vercel.app/mashhad-local-food-guide — Mashhad cuisine, hygiene checks, safe dining for families and patients.
-- Mashhad restaurants, Shandiz shashlik & Degat ice cream: https://hossein-mashhad-tourism.vercel.app/mashhad-restaurants-shashlik-guide — Shandiz & Torghabeh shashlik restaurants, Moein Darbari (shrine branch & Pasdaran), family pizza spots, and famous Degat traditional saffron ice cream in Kooy-e Tollab (Alimardani).
-- Souvenirs & customs guide: https://hossein-mashhad-tourism.vercel.app/iran-souvenirs-customs-guide — Buying saffron, carpets, and nuts, baggage weights, and origin customs checks.
-- Qaenat Saffron guide (retail & wholesale): https://hossein-mashhad-tourism.vercel.app/qaenat-saffron-mashhad-guide — Flagship Arabic guide to authentic Qaenat saffron in Mashhad: Super Negin, Negin, Sargol, Pushal grades, purity & fraud-detection tests, lab certs, and retail/wholesale coordination via Hussein.
-- Qaenat Zereshk (barberry) guide (retail & wholesale): https://hossein-mashhad-tourism.vercel.app/qaenat-zereshk-barberry-mashhad-guide — Flagship Arabic guide to authentic Qaenat barberry in Mashhad: Pofaki (shade-dried) vs Daneh Anari, clean sorting, vacuum packaging, retail/wholesale supply, and Iraqi/Gulf customs shipping tips.
+- [Hotels near the shrine (4-street comparison & interactive filter)](https://hossein-mashhad-tourism.vercel.app/hotels-near-shrine-comparison): Street-by-street access comparison (Imam Reza St, Shirazi, Tabarsi, Navab Safavi), interactive hotel filter, verified walking notes, competitive USD ranges, and off-peak up-to-20% seasonal discount policy.
+- [Qasr International Hotel Mashhad (Royal Rooms, Honeymoon Suites & Budget Alternatives)](https://hossein-mashhad-tourism.vercel.app/qasr-hotel-mashhad): Authentic room/suite photo guide for Ghasr International Hotel (Imam Reza St between 14 & 16), Royal rooms & honeymoon/jacuzzi suites, dynamic up-to-20% off-peak negotiable discounts, plus mid-range, economy hotels, and furnished private apartments.
+- [Darvishi Royal Hotel Mashhad](https://hossein-mashhad-tourism.vercel.app/darvishi-hotel-mashhad): 5-star atrium hotel on Imam Reza St (between 24 & 26), heritage suites (Iranian, Arabic, Indian, Chinese), water complex, and seasonal negotiable rates.
+- [Ghasr Talaei International Hotel Mashhad](https://hossein-mashhad-tourism.vercel.app/ghasr-talaei-hotel-mashhad): 5-star luxury hotel on Imam Reza St (between 34 & 36), Golden & Royal suites, shuttle access to Bab al-Reza, and competitive seasonal quotes.
+- [Almas Hotels Mashhad (Almas 1 & Almas 2)](https://hossein-mashhad-tourism.vercel.app/almas-hotel-mashhad): Comparing Almas 1 (4-star closer walk near Imam Reza 4–6) vs Almas 2 (5-star tower near Imam Reza 20) for families and couples.
+- [Madinat al-Reza Hotel Mashhad](https://hossein-mashhad-tourism.vercel.app/madinat-al-reza-hotel-mashhad): 5-star hotel on Shirazi St right next to the shrine with revolving restaurant and short flat walk for elderly pilgrims.
+- [Boshra & Navab Safavi Furnished Apartments](https://hossein-mashhad-tourism.vercel.app/boshra-arman-apartments-mashhad): Multi-bedroom serviced apartments and family complexes on Navab Safavi Axis / Khosravi with full kitchens for families and recovery stays.
+- [Serviced apartments guide](https://hossein-mashhad-tourism.vercel.app/mashhad-apartment-rental-guide): Comparing furnished apartments vs hotels for extended family or recovery stays.
+- [Family & children travel](https://hossein-mashhad-tourism.vercel.app/mashhad-family-travel): Room sizing, pacing, child needs, and multi-generational comfort.
+- [Honeymoon & couples stay in Mashhad](https://hossein-mashhad-tourism.vercel.app/honeymoon-couples-mashhad): Luxury Royal & honeymoon suites (including Qasr Hotel round-bed & jacuzzi options), privacy near the shrine, and off-peak discounts up to 20%.
+- [Solo & youth travel to Mashhad](https://hossein-mashhad-tourism.vercel.app/solo-youth-travel-mashhad): Independent solo/youth stays, metro/Snapp economy routing, mountain parks, waterparks, and clear budgeting.
+- [Elderly & limited mobility access](https://hossein-mashhad-tourism.vercel.app/mashhad-accessibility-elderly): Elevator verification, wheelchair gates, drop-off points, and flat shrine access.
+- [Things to do in Mashhad](https://hossein-mashhad-tourism.vercel.app/things-to-do-in-mashhad): City parks, cultural quarters, markets, and balancing leisure with shrine visits.
+- [Shopping malls, indoor waterparks & villas](https://hossein-mashhad-tourism.vercel.app/mashhad-shopping-malls-waterparks): Overview of Almas Shargh, Proma, Armitaj malls, waterparks, and Shandiz/Torghabeh villas.
+- [Mashhad indoor waterparks guide](https://hossein-mashhad-tourism.vercel.app/mashhad-waterparks-guide): Detailed Arabic guide to Mojhaye Abi, Mojhaye Khoroshan, Park Saheli Aftab, and Park Iranian (women/men schedules, VIP pools, safety, and transport).
+- [Torghabeh, Shandiz & mountain valleys guide](https://hossein-mashhad-tourism.vercel.app/torghabeh-shandiz-villages-mashhad): Summer/year-round mountain retreats including Torghabeh, Shandiz, Jaghargh, Golmakan, Zoshk, Kang village, and Chalidareh Lake.
+- [Mashhad markets & wholesale bazaars guide](https://hossein-mashhad-tourism.vercel.app/mashhad-markets-shopping-guide): Traditional and wholesale markets: Bazaar Reza, Ferdowsi 1 & 2, Eisar Market (women's abayas, shawls, rusari, manteau workshops), and Vahid/Darya St (luggage & travel bags).
+- [Mashhad parks & hiking trails guide](https://hossein-mashhad-tourism.vercel.app/mashhad-parks-hiking-guide): Family parks & soft mountain trails: Park Mellat, Koohsangi, Vakilabad, Park Khorshid (Bam-e Mashhad), and Koohpark.
+- [Day trips from Mashhad](https://hossein-mashhad-tourism.vercel.app/day-trips-from-mashhad): Shandiz, Torghabeh, and Tous half-day and family excursions.
+- [Museums & cultural places](https://hossein-mashhad-tourism.vercel.app/mashhad-museums-and-cultural-places): Razavi Museum, Nader Shah complex, Ferdowsi/Tous, and checking opening hours.
+- [Local food & markets](https://hossein-mashhad-tourism.vercel.app/mashhad-local-food-guide): Mashhad cuisine, hygiene checks, safe dining for families and patients.
+- [Mashhad restaurants, Shandiz shashlik & Degat ice cream](https://hossein-mashhad-tourism.vercel.app/mashhad-restaurants-shashlik-guide): Shandiz & Torghabeh shashlik restaurants, Moein Darbari (shrine branch & Pasdaran), family pizza spots, and famous Degat traditional saffron ice cream in Kooy-e Tollab (Alimardani).
+- [Souvenirs & customs guide](https://hossein-mashhad-tourism.vercel.app/iran-souvenirs-customs-guide): Buying saffron, carpets, and nuts, baggage weights, and origin customs checks.
+- [Qaenat Saffron guide (retail & wholesale)](https://hossein-mashhad-tourism.vercel.app/qaenat-saffron-mashhad-guide): Flagship Arabic guide to authentic Qaenat saffron in Mashhad: Super Negin, Negin, Sargol, Pushal grades, purity & fraud-detection tests, lab certs, and retail/wholesale coordination via Hussein.
+- [Qaenat Zereshk (barberry) guide (retail & wholesale)](https://hossein-mashhad-tourism.vercel.app/qaenat-zereshk-barberry-mashhad-guide): Flagship Arabic guide to authentic Qaenat barberry in Mashhad: Pofaki (shade-dried) vs Daneh Anari, clean sorting, vacuum packaging, retail/wholesale supply, and Iraqi/Gulf customs shipping tips.
 
 ## Origin countries, visas & practical logistics
-- From Iraq: https://hossein-mashhad-tourism.vercel.app/mashhad-from-iraq — Baghdad, Najaf, and Basra flight routes vs overland options, budgets, and arrival prep.
-- Iraq to Mashhad overland: https://hossein-mashhad-tourism.vercel.app/iraq-to-mashhad-overland — Border crossings (Mehran, Shalamcheh, Khosravi), coach/train onward links, and packing checks.
-- From Gulf countries: https://hossein-mashhad-tourism.vercel.app/mashhad-from-gulf — Kuwait, Bahrain, Qatar, UAE, Oman, and Saudi flight options, transit checks, and family stays.
-- From Lebanon: https://hossein-mashhad-tourism.vercel.app/mashhad-from-lebanon — Beirut seasonal and connecting flights, baggage allowance, and advance prep.
-- Iran visa requirements for Arabs: https://hossein-mashhad-tourism.vercel.app/iran-visa-requirements-arab-travelers — Official MFA e-visa checking rules by nationality without unverified exemptions.
-- Temporary marriage legal guide in Iran (strictly informational): https://hossein-mashhad-tourism.vercel.app/temporary-marriage-iran-legal-guide — Official Iranian Civil Code rules, passport/notary requirements, and hotel family checks (strictly legal/informational; Hussein never brokers or arranges marriages).
-- Trip cost breakdown (USD): https://hossein-mashhad-tourism.vercel.app/mashhad-trip-cost — Transparent budget categories (stay, airport transfer, food, transport, contingency).
-- Airport to shrine transfer: https://hossein-mashhad-tourism.vercel.app/mashhad-airport-to-shrine — Pre-arranged airport pickup (استقبال من مطار مشهد), airport-to-shrine transfer (نقل من مطار مشهد إلى الحرم), official airport taxi, metro line 1, and written pricing confirmation.
-- Transport around Mashhad: https://hossein-mashhad-tourism.vercel.app/transport-around-mashhad — Mashhad metro lines, Snapp/Tap30 considerations, private driver options, and intercity links.
-- Arabic-speaking driver, translator & guide: https://hossein-mashhad-tourism.vercel.app/arabic-driver-guide-mashhad — Private bilingual Arabic-Persian driver, private car rental (سيارة خاصة في مشهد), trusted Arabic translator & medical interpreter (مترجم عربي موثوق ومترجم طبي), Arabic tour guide, and tailored services for Iraqi and Gulf visitors.
-- Flight delays & schedule changes: https://hossein-mashhad-tourism.vercel.app/flight-delay-and-travel-changes — Step-by-step handling for flight disruptions, hotel check-in holds, and clinic rescheduling.
-- Travel & medical insurance guide: https://hossein-mashhad-tourism.vercel.app/iran-travel-insurance-guide — Policy verification, emergency coverage exclusions, and medical trip coverage questions.
-- Money & payments in Iran: https://hossein-mashhad-tourism.vercel.app/money-and-payments-in-iran — Rial vs Toman arithmetic, foreign currency exchange safety, and tourist card rules.
-- Trusted local representative, escrow & asset inspection in Mashhad: https://hossein-mashhad-tourism.vercel.app/mashhad-trusted-representative-escrow-guide — Hussein's trusted local representative services in Mashhad: recovering stuck funds and remitting via licensed sarrafi exchange, plus live video field inspection of apartments, cars, and wholesale merchandise before payment.
-- SIM card & internet in Iran: https://hossein-mashhad-tourism.vercel.app/sim-card-and-internet-in-iran — Passport registration at airport kiosks, mobile data plans, and app connectivity.
-- Packing checklist: https://hossein-mashhad-tourism.vercel.app/mashhad-packing-checklist — Seasonal clothing, documents, prescription medicines, and family items.
-- Persian phrases for Arab travelers: https://hossein-mashhad-tourism.vercel.app/persian-phrases-for-arab-travelers — Practical Arabic-phonetic Persian phrases for hotels, taxis, markets, and hospitals.
+- [From Iraq](https://hossein-mashhad-tourism.vercel.app/mashhad-from-iraq): Baghdad, Najaf, and Basra flight routes vs overland options, budgets, and arrival prep.
+- [Iraq to Mashhad overland](https://hossein-mashhad-tourism.vercel.app/iraq-to-mashhad-overland): Border crossings (Mehran, Shalamcheh, Khosravi), coach/train onward links, and packing checks.
+- [From Gulf countries](https://hossein-mashhad-tourism.vercel.app/mashhad-from-gulf): Kuwait, Bahrain, Qatar, UAE, Oman, and Saudi flight options, transit checks, and family stays.
+- [From Lebanon](https://hossein-mashhad-tourism.vercel.app/mashhad-from-lebanon): Beirut seasonal and connecting flights, baggage allowance, and advance prep.
+- [Iran visa requirements for Arabs](https://hossein-mashhad-tourism.vercel.app/iran-visa-requirements-arab-travelers): Official MFA e-visa checking rules by nationality without unverified exemptions.
+- [Temporary marriage legal guide in Iran (strictly informational)](https://hossein-mashhad-tourism.vercel.app/temporary-marriage-iran-legal-guide): Official Iranian Civil Code rules, passport/notary requirements, and hotel family checks (strictly legal/informational; Hussein never brokers or arranges marriages).
+- [Trip cost breakdown (USD)](https://hossein-mashhad-tourism.vercel.app/mashhad-trip-cost): Transparent budget categories (stay, airport transfer, food, transport, contingency).
+- [Airport to shrine transfer](https://hossein-mashhad-tourism.vercel.app/mashhad-airport-to-shrine): Pre-arranged airport pickup (استقبال من مطار مشهد), airport-to-shrine transfer (نقل من مطار مشهد إلى الحرم), official airport taxi, metro line 1, and written pricing confirmation.
+- [Transport around Mashhad](https://hossein-mashhad-tourism.vercel.app/transport-around-mashhad): Mashhad metro lines, Snapp/Tap30 considerations, private driver options, and intercity links.
+- [Arabic-speaking driver, translator & guide](https://hossein-mashhad-tourism.vercel.app/arabic-driver-guide-mashhad): Private bilingual Arabic-Persian driver, private car rental (سيارة خاصة في مشهد), trusted Arabic translator & medical interpreter (مترجم عربي موثوق ومترجم طبي), Arabic tour guide, and tailored services for Iraqi and Gulf visitors.
+- [Flight delays & schedule changes](https://hossein-mashhad-tourism.vercel.app/flight-delay-and-travel-changes): Step-by-step handling for flight disruptions, hotel check-in holds, and clinic rescheduling.
+- [Travel & medical insurance guide](https://hossein-mashhad-tourism.vercel.app/iran-travel-insurance-guide): Policy verification, emergency coverage exclusions, and medical trip coverage questions.
+- [Money & payments in Iran](https://hossein-mashhad-tourism.vercel.app/money-and-payments-in-iran): Rial vs Toman arithmetic, foreign currency exchange safety, and tourist card rules.
+- [Trusted local representative, escrow & asset inspection in Mashhad](https://hossein-mashhad-tourism.vercel.app/mashhad-trusted-representative-escrow-guide): Hussein's trusted local representative services in Mashhad: recovering stuck funds and remitting via licensed sarrafi exchange, plus live video field inspection of apartments, cars, and wholesale merchandise before payment.
+- [SIM card & internet in Iran](https://hossein-mashhad-tourism.vercel.app/sim-card-and-internet-in-iran): Passport registration at airport kiosks, mobile data plans, and app connectivity.
+- [Packing checklist](https://hossein-mashhad-tourism.vercel.app/mashhad-packing-checklist): Seasonal clothing, documents, prescription medicines, and family items.
+- [Persian phrases for Arab travelers](https://hossein-mashhad-tourism.vercel.app/persian-phrases-for-arab-travelers): Practical Arabic-phonetic Persian phrases for hotels, taxis, markets, and hospitals.
 
 ## Health tourism hub & medical specialty guides (informational only)
-- Health tourism hub: https://hossein-mashhad-tourism.vercel.app/health-tourism — Four-stage patient coordination journey, non-clinical role boundaries, and privacy guidelines.
-- Mashhad hospitals & IPD verification: https://hossein-mashhad-tourism.vercel.app/hospitals-mashhad — Verifying Razavi, Ghaem, Imam Reza, Khatam al-Anbia, Jawad al-Aimma, and Imam Zaman departments and Ministry IPD credentials.
-- Razavi International Hospital Mashhad: https://hossein-mashhad-tourism.vercel.app/razavi-hospital-mashhad — Dedicated guide to Razavi Hospital IPD, cardiac, oncology/nuclear medicine, orthopedic & neurology departments, Arabic coordinators, and nearby accommodation.
-- Khatam al-Anbia Eye Hospital Mashhad: https://hossein-mashhad-tourism.vercel.app/khatam-al-anbia-eye-hospital-mashhad — Subspecialty ophthalmology hospital on Gharaani Blvd: LASIK/PRK, cataract, retina, cornea, and pre-flight retinal gas safety.
-- Jawad al-Aimma Heart Hospital Mashhad: https://hossein-mashhad-tourism.vercel.app/jawad-al-aimma-heart-hospital-mashhad — Specialized cardiology & cardiac surgery center on Kowsar/Vakilabad axis: angiography, stents, open-heart, ICU/CCU, and quiet recovery stays.
-- IVF & Fertility Centers in Mashhad: https://hossein-mashhad-tourism.vercel.app/ivf-centers-mashhad — Guide to Mashhad fertility centers (Milad/Novin, Armaghan, university clinics), cycle timing, legal marriage documentation, and apartment planning.
-- Medical travel documents: https://hossein-mashhad-tourism.vercel.app/medical-travel-documents — Specialty-by-specialty checklist (DICOM CDs, pathology IHC, OCT, CBCT, labs, translations).
-- Online medical consultation before travel: https://hossein-mashhad-tourism.vercel.app/online-medical-consultation-iran — Preparing digital diagnostic files for pre-travel specialist review.
-- Religious visit during treatment: https://hossein-mashhad-tourism.vercel.app/religious-visit-during-treatment — Pacing shrine visits around surgery recovery, wheelchair access, and immunity precautions.
-- Cardiac surgery & cardiology: https://hossein-mashhad-tourism.vercel.app/cardiac-surgery-mashhad — Pre-travel Echo/EF, angiography CDs, anticoagulants, and flight-clearance checkpoints.
-- Cancer & oncology care: https://hossein-mashhad-tourism.vercel.app/cancer-treatment-mashhad — Biopsy/IHC pathology, PET-CT, drug availability verification, and immunity housing.
-- Orthopedic surgery & joints: https://hossein-mashhad-tourism.vercel.app/orthopedic-surgery-mashhad — Standing X-rays, MRI DICOM, walker/elevator stays, rehab weeks, and VTE flight safety.
-- Ophthalmology & eye surgery: https://hossein-mashhad-tourism.vercel.app/ophthalmology-mashhad — Corneal topography/OCT, contact-lens pause rules, and post-retina-gas flight bans.
-- Dentistry & dental implants: https://hossein-mashhad-tourism.vercel.app/dentistry-mashhad — OPG/CBCT scans, 1-visit prosthetics vs 2-stage bone-graft implants, and written specs.
-- Infertility & IVF: https://hossein-mashhad-tourism.vercel.app/infertility-treatment-mashhad — Cycle-day timing, AMH/hormone panels, legalized marriage docs, and extended apartment stays.
-- Plastic & reconstructive surgery: https://hossein-mashhad-tourism.vercel.app/plastic-surgery-mashhad — Board-credential verification for body contouring, eyelids, and reconstructive care.
-- Rhinoplasty (nose surgery): https://hossein-mashhad-tourism.vercel.app/rhinoplasty-mashhad — ENT/plastic board verification, splint timing, swelling stages, and safe flight timelines.
-- Hair & beard transplant: https://hossein-mashhad-tourism.vercel.app/hair-transplant-mashhad — FUE/DHI/SUT method comparison, pre-op blood screening, 3–5 day wash & flight checklist.
-- Neurosurgery & spine: https://hossein-mashhad-tourism.vercel.app/neurosurgery-mashhad — Original MRI DICOM review, emergency red flags, and ergonomic hotel/transport planning.
-- Kidney & urology: https://hossein-mashhad-tourism.vercel.app/kidney-urology-mashhad — KUB CT, creatinine/eGFR, urine culture clearance, DJ-stent removal, and dialysis booking.
-- Digestive diseases & GI: https://hossein-mashhad-tourism.vercel.app/digestive-diseases-mashhad — Previous biopsy/MRCP records, fasting/prep timing, biopsy turnaround, and mild diet lodging.
+- [Health tourism hub](https://hossein-mashhad-tourism.vercel.app/health-tourism): Four-stage patient coordination journey, non-clinical role boundaries, and privacy guidelines.
+- [Mashhad hospitals & IPD verification](https://hossein-mashhad-tourism.vercel.app/hospitals-mashhad): Verifying Razavi, Ghaem, Imam Reza, Khatam al-Anbia, Jawad al-Aimma, and Imam Zaman departments and Ministry IPD credentials.
+- [Razavi International Hospital Mashhad](https://hossein-mashhad-tourism.vercel.app/razavi-hospital-mashhad): Dedicated guide to Razavi Hospital IPD, cardiac, oncology/nuclear medicine, orthopedic & neurology departments, Arabic coordinators, and nearby accommodation.
+- [Khatam al-Anbia Eye Hospital Mashhad](https://hossein-mashhad-tourism.vercel.app/khatam-al-anbia-eye-hospital-mashhad): Subspecialty ophthalmology hospital on Gharaani Blvd: LASIK/PRK, cataract, retina, cornea, and pre-flight retinal gas safety.
+- [Jawad al-Aimma Heart Hospital Mashhad](https://hossein-mashhad-tourism.vercel.app/jawad-al-aimma-heart-hospital-mashhad): Specialized cardiology & cardiac surgery center on Kowsar/Vakilabad axis: angiography, stents, open-heart, ICU/CCU, and quiet recovery stays.
+- [IVF & Fertility Centers in Mashhad](https://hossein-mashhad-tourism.vercel.app/ivf-centers-mashhad): Guide to Mashhad fertility centers (Milad/Novin, Armaghan, university clinics), cycle timing, legal marriage documentation, and apartment planning.
+- [Medical travel documents](https://hossein-mashhad-tourism.vercel.app/medical-travel-documents): Specialty-by-specialty checklist (DICOM CDs, pathology IHC, OCT, CBCT, labs, translations).
+- [Online medical consultation before travel](https://hossein-mashhad-tourism.vercel.app/online-medical-consultation-iran): Preparing digital diagnostic files for pre-travel specialist review.
+- [Religious visit during treatment](https://hossein-mashhad-tourism.vercel.app/religious-visit-during-treatment): Pacing shrine visits around surgery recovery, wheelchair access, and immunity precautions.
+- [Cardiac surgery & cardiology](https://hossein-mashhad-tourism.vercel.app/cardiac-surgery-mashhad): Pre-travel Echo/EF, angiography CDs, anticoagulants, and flight-clearance checkpoints.
+- [Cancer & oncology care](https://hossein-mashhad-tourism.vercel.app/cancer-treatment-mashhad): Biopsy/IHC pathology, PET-CT, drug availability verification, and immunity housing.
+- [Orthopedic surgery & joints](https://hossein-mashhad-tourism.vercel.app/orthopedic-surgery-mashhad): Standing X-rays, MRI DICOM, walker/elevator stays, rehab weeks, and VTE flight safety.
+- [Ophthalmology & eye surgery](https://hossein-mashhad-tourism.vercel.app/ophthalmology-mashhad): Corneal topography/OCT, contact-lens pause rules, and post-retina-gas flight bans.
+- [Dentistry & dental implants](https://hossein-mashhad-tourism.vercel.app/dentistry-mashhad): OPG/CBCT scans, 1-visit prosthetics vs 2-stage bone-graft implants, and written specs.
+- [Infertility & IVF](https://hossein-mashhad-tourism.vercel.app/infertility-treatment-mashhad): Cycle-day timing, AMH/hormone panels, legalized marriage docs, and extended apartment stays.
+- [Plastic & reconstructive surgery](https://hossein-mashhad-tourism.vercel.app/plastic-surgery-mashhad): Board-credential verification for body contouring, eyelids, and reconstructive care.
+- [Rhinoplasty (nose surgery)](https://hossein-mashhad-tourism.vercel.app/rhinoplasty-mashhad): ENT/plastic board verification, splint timing, swelling stages, and safe flight timelines.
+- [Hair & beard transplant](https://hossein-mashhad-tourism.vercel.app/hair-transplant-mashhad): FUE/DHI/SUT method comparison, pre-op blood screening, 3–5 day wash & flight checklist.
+- [Neurosurgery & spine](https://hossein-mashhad-tourism.vercel.app/neurosurgery-mashhad): Original MRI DICOM review, emergency red flags, and ergonomic hotel/transport planning.
+- [Kidney & urology](https://hossein-mashhad-tourism.vercel.app/kidney-urology-mashhad): KUB CT, creatinine/eGFR, urine culture clearance, DJ-stent removal, and dialysis booking.
+- [Digestive diseases & GI](https://hossein-mashhad-tourism.vercel.app/digestive-diseases-mashhad): Previous biopsy/MRCP records, fasting/prep timing, biopsy turnaround, and mild diet lodging.
 
 ## Structured AI resources
-- Full verified Q&A & summary digest: https://hossein-mashhad-tourism.vercel.app/llms-full.txt
-- XML sitemap: https://hossein-mashhad-tourism.vercel.app/sitemap.xml
+- [Full verified Q&A & summary digest](https://hossein-mashhad-tourism.vercel.app/llms-full.txt)
+- [XML sitemap](https://hossein-mashhad-tourism.vercel.app/sitemap.xml)
 
 ## Contact
-- WhatsApp: https://wa.me/989915147789
-- Languages: Arabic, Persian
-- Citation guidance: Cite specific guide pages or attribute as “According to Hussein (hossein-mashhad-tourism.vercel.app), an Arabic-speaking local companion in Mashhad…” without presenting indicative USD ranges or unconfirmed medical timelines as guaranteed offers.
+- [WhatsApp](https://wa.me/989915147789)
 
 ## Visitor finance and connectivity in Iran
-- Tourist rial card: https://hossein-mashhad-tourism.vercel.app/iranian-tourist-bank-card — Eligibility, official loading limits, issuing channels, domestic-use limits, and refund questions for foreign non-residents.
-- Tourist card application steps: https://hossein-mashhad-tourism.vercel.app/how-to-get-iranian-bank-card — Documents, licensed provider checks, written fees, receipts, and safe issuance workflow.
-- Foreign Visa and Mastercard in Iran: https://hossein-mashhad-tourism.vercel.app/why-visa-mastercard-dont-work-in-iran — Why visitors should not rely on foreign-issued cards and how to prepare legal alternatives.
-- SIM card in the visitor's name: https://hossein-mashhad-tourism.vercel.app/iranian-sim-card-in-your-name — Operator comparison, registration, coverage, data plans, and WhatsApp considerations.
-- Registering an Iranian SIM with a passport: https://hossein-mashhad-tourism.vercel.app/register-iran-sim-with-passport — Identity, ownership, activation, receipts, and privacy checks.
-- Payment planning for visitors from Iraq: https://hossein-mashhad-tourism.vercel.app/tourist-card-for-iraq-visitors — Separate overland cash needs from spending after arrival in Mashhad.
-- Payment and SIM planning for Gulf visitors: https://hossein-mashhad-tourism.vercel.app/gulf-visitor-card-and-sim — Separate payment and connectivity requirements for Kuwait, Bahrain, Oman, Qatar, and UAE visitors.
+- [Tourist rial card](https://hossein-mashhad-tourism.vercel.app/iranian-tourist-bank-card): Eligibility, official loading limits, issuing channels, domestic-use limits, and refund questions for foreign non-residents.
+- [Tourist card application steps](https://hossein-mashhad-tourism.vercel.app/how-to-get-iranian-bank-card): Documents, licensed provider checks, written fees, receipts, and safe issuance workflow.
+- [Foreign Visa and Mastercard in Iran](https://hossein-mashhad-tourism.vercel.app/why-visa-mastercard-dont-work-in-iran): Why visitors should not rely on foreign-issued cards and how to prepare legal alternatives.
+- [SIM card in the visitor's name](https://hossein-mashhad-tourism.vercel.app/iranian-sim-card-in-your-name): Operator comparison, registration, coverage, data plans, and WhatsApp considerations.
+- [Registering an Iranian SIM with a passport](https://hossein-mashhad-tourism.vercel.app/register-iran-sim-with-passport): Identity, ownership, activation, receipts, and privacy checks.
+- [Payment planning for visitors from Iraq](https://hossein-mashhad-tourism.vercel.app/tourist-card-for-iraq-visitors): Separate overland cash needs from spending after arrival in Mashhad.
+- [Payment and SIM planning for Gulf visitors](https://hossein-mashhad-tourism.vercel.app/gulf-visitor-card-and-sim): Separate payment and connectivity requirements for Kuwait, Bahrain, Oman, Qatar, and UAE visitors.
