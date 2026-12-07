@@ -246,6 +246,112 @@ function initializeHotelFilter() {
   });
 }
 
+
+function initializeArticleToc() {
+  const main = document.querySelector("main.site-page");
+  if (!main || main.querySelector(".article-toc")) return;
+
+  const excludedContainers = [
+    ".quick-answer", ".social-block", ".page-grid", ".page-card",
+    ".related-content", ".blog-cta", ".site-menu", ".site-footer",
+    ".footer-nav", "nav", "footer", "aside"
+  ].join(", ");
+  const excludedTitles = new Set([
+    "أدلة مرتبطة", "أدلة مرتبطه", "أدلة ذات صلة",
+    "أدلة تساعدك على التخطيط", "أدلة عملية قبل الوصول إلى مشهد",
+    "أدلة مرتبطة قد تفيدك", "روابط ذات صلة", "مقالات ذات صلة",
+    "محتوى مرتبط", "تابع حسين", "الخطوة التالية"
+  ]);
+
+  const headings = Array.from(main.querySelectorAll("h2, h3")).filter((heading) => {
+    if (heading.closest(excludedContainers)) return false;
+    const label = heading.textContent.replace(/\s+/g, " ").trim();
+    if (!label || excludedTitles.has(label)) return false;
+    if (/^أدلة مرتبطة/.test(label) || /^أدلة ذات صلة/.test(label)) return false;
+    return true;
+  });
+  if (headings.length < 2) return;
+
+  const idCounts = new Map();
+  document.querySelectorAll("[id]").forEach((element) => {
+    if (element.id) idCounts.set(element.id, (idCounts.get(element.id) || 0) + 1);
+  });
+  const assignedIds = new Set();
+
+  headings.forEach((heading, index) => {
+    let id = heading.id.trim();
+    if (!id || assignedIds.has(id) || idCounts.get(id) > 1) {
+      const slug = heading.textContent
+        .normalize("NFKD")
+        .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g, "")
+        .replace(/[^\p{L}\p{N}]+/gu, "-")
+        .replace(/^-+|-+$/g, "")
+        .toLowerCase();
+      const baseId = "section-" + (slug || String(index + 1));
+      let candidate = baseId;
+      let suffix = 2;
+      while (idCounts.has(candidate) || assignedIds.has(candidate)) {
+        candidate = baseId + "-" + suffix;
+        suffix += 1;
+      }
+      id = candidate;
+      heading.id = id;
+    }
+    assignedIds.add(id);
+    if (!heading.hasAttribute("tabindex")) heading.setAttribute("tabindex", "-1");
+  });
+
+  const nav = document.createElement("nav");
+  nav.className = "article-toc";
+  nav.setAttribute("aria-label", "فهرس محتويات الصفحة");
+
+  const details = document.createElement("details");
+  details.open = true;
+  const summary = document.createElement("summary");
+  summary.textContent = "محتويات الدليل";
+  details.appendChild(summary);
+
+  const list = document.createElement("ol");
+  list.className = "article-toc__list";
+  let currentH2Item = null;
+
+  headings.forEach((heading) => {
+    const item = document.createElement("li");
+    item.className = "article-toc__item article-toc__item--" + heading.tagName.toLowerCase();
+    const link = document.createElement("a");
+    link.href = "#" + heading.id;
+    link.textContent = heading.textContent.replace(/\s+/g, " ").trim();
+    item.appendChild(link);
+
+    if (heading.tagName === "H3" && currentH2Item) {
+      let sublist = currentH2Item.querySelector(":scope > .article-toc__sublist");
+      if (!sublist) {
+        sublist = document.createElement("ol");
+        sublist.className = "article-toc__sublist";
+        currentH2Item.appendChild(sublist);
+      }
+      sublist.appendChild(item);
+    } else {
+      list.appendChild(item);
+      if (heading.tagName === "H2") currentH2Item = item;
+    }
+  });
+
+  details.appendChild(list);
+  nav.appendChild(details);
+
+  const firstHeading = headings[0];
+  const firstSection = firstHeading.closest(".article-section, .faq-section");
+  if (firstSection && main.contains(firstSection)) {
+    firstSection.parentNode.insertBefore(nav, firstSection);
+  } else {
+    firstHeading.parentNode.insertBefore(nav, firstHeading);
+  }
+
+  main.classList.add("has-article-toc");
+  document.documentElement.classList.add("has-article-toc");
+}
+
 function initializeSite() {
   const whatsappLinks = document.querySelectorAll("#whatsapp-link, #hero-whatsapp-link, .head-link, .mobile-cta, .header-wa");
   const setupWarning = document.getElementById("setup-warning");
@@ -265,6 +371,7 @@ function initializeSite() {
   initializeTripCalculator();
   initializeBlogFilter();
   initializeHotelFilter();
+  initializeArticleToc();
 
   const button = document.querySelector(".menu-toggle");
   const menu = document.getElementById("site-menu");

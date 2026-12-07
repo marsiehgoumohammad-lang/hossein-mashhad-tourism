@@ -2070,3 +2070,99 @@ body:not(.home-page):not(.blog-index-page) footer .social-links a svg {
   height: 20px;
   color: currentColor;
 }
+
+
+/* ---------- Per-page article table of contents ---------- */
+.article-toc {
+  margin: 22px 0 28px;
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--cream-dark, #f7f3e8);
+  direction: rtl;
+}
+.article-toc details { margin: 0; }
+.article-toc summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 28px;
+  color: var(--primary);
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.7;
+  cursor: pointer;
+  list-style: none;
+}
+.article-toc summary::-webkit-details-marker { display: none; }
+.article-toc summary::after {
+  content: "+";
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  flex: 0 0 26px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: var(--primary);
+  font-size: 1.1rem;
+  line-height: 1;
+}
+.article-toc details[open] > summary::after { content: "−"; }
+.article-toc__list {
+  margin: 13px 0 0;
+  padding: 12px 22px 0 0;
+  border-top: 1px solid var(--border);
+  list-style: decimal;
+}
+.article-toc__item {
+  padding: 3px 0;
+  color: var(--gold-text, #92721b);
+  line-height: 1.8;
+}
+.article-toc__item::marker { font-weight: 700; }
+.article-toc__item > a {
+  color: var(--primary);
+  font-size: 0.94rem;
+  font-weight: 600;
+  text-decoration: none;
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+}
+.article-toc__item > a:hover {
+  color: var(--gold-text, #92721b);
+  text-decoration: underline;
+}
+.article-toc__item > a:focus-visible,
+.article-toc summary:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 5px;
+}
+.article-toc__sublist {
+  margin: 3px 0;
+  padding-inline-start: 22px;
+  list-style: circle;
+}
+.article-toc__sublist .article-toc__item > a {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+main.site-page.has-article-toc h2,
+main.site-page.has-article-toc h3 {
+  scroll-margin-top: 96px;
+}
+html.has-article-toc { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html.has-article-toc { scroll-behavior: auto; }
+}
+@media (max-width: 599px) {
+  .article-toc {
+    margin: 18px 0 24px;
+    padding: 14px 15px;
+    border-radius: 13px;
+  }
+  .article-toc__item > a { font-size: 0.91rem; }
+  .article-toc__sublist .article-toc__item > a { font-size: 0.87rem; }
+}
