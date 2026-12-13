@@ -423,3 +423,78 @@ if (document.readyState === "loading") {
 } else {
   initializeSite();
 }
+
+// GA4 conversion-intent tracking. The GTM container is installed site-wide.
+(function initializeConversionTracking() {
+  if (window.__hosseinConversionTrackingInitialized) return;
+  window.__hosseinConversionTrackingInitialized = true;
+
+  function sendConversionEvent(eventName, parameters) {
+    window.dataLayer = window.dataLayer || [];
+    if (typeof window.gtag === "function") {
+      window.gtag("event", eventName, parameters);
+    } else {
+      window.dataLayer.push({ event: eventName, ...parameters });
+    }
+  }
+
+  function getLinkPlacement(link) {
+    if (link.closest(".hero")) return "hero";
+    if (link.closest(".site-header")) return "header";
+    if (link.closest(".site-footer, footer")) return "footer";
+    if (link.closest(".mobile-cta, .mobile-bottom-nav")) return "mobile_cta";
+    return "content";
+  }
+
+  document.addEventListener("click", (event) => {
+    const target = event.target;
+    const link = target && typeof target.closest === "function"
+      ? target.closest("a[href]")
+      : null;
+    if (!link) return;
+
+    const href = (link.getAttribute("href") || "").trim();
+    const normalizedHref = href.toLowerCase();
+    let eventName = "";
+
+    if (/^(https?:)?\/\/(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)(\/|$)/i.test(href)) {
+      eventName = "whatsapp_click";
+    } else if (normalizedHref.startsWith("tel:")) {
+      eventName = "phone_click";
+    } else if (normalizedHref.startsWith("mailto:")) {
+      eventName = "email_click";
+    }
+
+    if (!eventName) return;
+
+    const linkText = (
+      link.getAttribute("aria-label") ||
+      link.innerText ||
+      link.textContent ||
+      ""
+    ).replace(/\s+/g, " ").trim().slice(0, 100);
+
+    sendConversionEvent(eventName, {
+      link_url: href.slice(0, 500),
+      link_text: linkText,
+      link_id: link.id || "",
+      link_placement: getLinkPlacement(link),
+      page_path: window.location.pathname,
+      page_title: document.title
+    });
+  }, true);
+
+  document.addEventListener("submit", (event) => {
+    const form = event.target;
+    if (!(form instanceof HTMLFormElement)) return;
+    if (form.dataset.analyticsLeadSent === "true") return;
+    form.dataset.analyticsLeadSent = "true";
+
+    sendConversionEvent("generate_lead", {
+      form_id: form.id || "",
+      form_name: form.getAttribute("name") || form.getAttribute("aria-label") || "",
+      page_path: window.location.pathname,
+      page_title: document.title
+    });
+  }, true);
+})();
