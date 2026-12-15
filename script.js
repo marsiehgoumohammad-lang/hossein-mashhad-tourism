@@ -440,7 +440,7 @@ if (document.readyState === "loading") {
 
   function getLinkPlacement(link) {
     if (link.closest(".hero")) return "hero";
-    if (link.closest(".site-header")) return "header";
+    if (link.closest(".site-header, .header")) return "header";
     if (link.closest(".site-footer, footer")) return "footer";
     if (link.closest(".mobile-cta, .mobile-bottom-nav")) return "mobile_cta";
     return "content";
