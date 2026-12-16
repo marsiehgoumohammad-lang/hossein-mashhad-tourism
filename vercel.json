@@ -78,6 +78,11 @@
       "statusCode": 301
     },
     {
+      "source": "/flight-booking-from-iraq.html",
+      "destination": "/flight-booking-from-iraq",
+      "statusCode": 301
+    },
+    {
       "source": "/ghasr-talaei-hotel-mashhad.html",
       "destination": "/ghasr-talaei-hotel-mashhad",
       "statusCode": 301
