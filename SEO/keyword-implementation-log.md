@@ -298,7 +298,7 @@
 - Total master-map rows: 165.
 - Exact Arabic-normalized phrase match on the mapped owner URL: 153.
 - Phrase match after Arabic article/conjunction normalization: 7.
-- Five source-approved language/spelling variants are mapped to their clean Arabic canonical equivalents (rows 25, 33, 58, 60, 61).
+- Five source-approved language/spelling variants are mapped to their clean Arabic canonical equivalents (rows 25, 33, 58, 60, 61). Row 25 deliberately uses the full respectful phrase rather than the abbreviated honorific, as the master map instructs. The row-60 canonical equivalent was added to the hotel comparison page during the final manual check.
 - Literal phrase gaps after the changes: 0 across P0, P1, P2 and P3. This is an on-page ownership/content audit, not a claim that all 165 queries currently rank or that Google reports measurable demand for each query.
 
 ### Google Search Console baseline
