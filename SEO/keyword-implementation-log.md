@@ -277,3 +277,49 @@
 - Se conservaron los usos culinarios, las diferencias habituales entre tipos y consejos prudentes de almacenamiento; se eliminaron promesas de autenticidad, disponibilidad o suministro garantizado.
 - Se actualizaron title, description, Open Graph, Twitter, H1, FAQPage JSON-LD y lastmod.
 - Validación estructural, de metadatos, JSON-LD y enlaces internos completada.
+
+## Arabic keyword bank implementation and main-branch QA — 2026-12-16
+
+### Scope and source of truth
+- Continued from the current `main` branch after commit `01361762096c1900dc582c4919b9226a54bf08f3`.
+- Used `SEO/arabic-keyword-master-map.md` (165 rows) as the exact keyword-to-primary-URL ownership source and `docs/standard-pillar-cluster.md` plus `SEO/arabic-content-cluster-plan.md` as the page/cluster rules.
+- The 5 non-literal language/script variants remain intentionally mapped to clean Arabic equivalents as the master map specifies: rows 25, 33, 58, 60 and 61. No Persian-only query spellings or awkward concatenations were forced into Arabic editorial copy.
+- No new duplicate/doorway pages were created. Existing page URLs, existing headings and original content were preserved; relevant supporting copy was added to the owner pages.
+
+### Implementation
+- Improved 25 existing HTML pages across pilgrimage, hotel comparison, Iraq travel, air-ticket guidance, visa preparation, airport transfer, driver/translator information, medical-tourism education, IVF/infertility, rhinoplasty, hospitals, oncology, family travel, winter travel, honeymoon, solo travel, legal information and payment education.
+- Fixed the flight-booking guide's missing H1 and corrected its visible breadcrumb so it matches the flight guide and its structured breadcrumb data.
+- Improved the hotel-comparison title and description around the actual hotel-in-Mashhad intent. Improved the winter-travel title/description after GSC showed meaningful impressions but no clicks. Removed an unnatural payment phrase from the search snippet while retaining it as a clearly framed user search question in the body.
+- Added contextual internal links and concise query explanations only where they help users; third-party ticket search/booking is explicitly described as being completed directly with the airline/platform, not as a service sold or issued by Hussein.
+- Medical and legal wording remains educational and conditional: no guaranteed treatment outcome, fabricated success rate, unsupported doctor ranking, medical prescription, or claim that Hussein performs a regulated service was added.
+- Updated `dateModified` on changed pages where the property exists and updated the 25 corresponding sitemap `lastmod` values to `2026-12-16`.
+
+### Keyword coverage verification
+- Total master-map rows: 165.
+- Exact Arabic-normalized phrase match on the mapped owner URL: 153.
+- Phrase match after Arabic article/conjunction normalization: 7.
+- Five source-approved language/spelling variants are mapped to their clean Arabic canonical equivalents (rows 25, 33, 58, 60, 61).
+- Literal phrase gaps after the changes: 0 across P0, P1, P2 and P3. This is an on-page ownership/content audit, not a claim that all 165 queries currently rank or that Google reports measurable demand for each query.
+
+### Google Search Console baseline
+- Search type: Web; property `https://hossein-mashhad-tourism.vercel.app/`; date range 2026-11-16 through 2026-12-13 (28 days).
+- Page-dimension report: 52 returned page rows, 789 impressions, 15 clicks, 1.90% aggregate CTR over those returned rows, and 8.72 impression-weighted average position.
+- Largest page opportunities in the returned rows: hotel comparison (84 impressions, 0 clicks, position 9.08); winter travel (83, 0, 8.39); shrine gates guide (72, 1, 7.33); temporary-marriage legal guide (64, 1, 6.16); waterparks guide (62, 0, 6.98).
+- Query/page/country data is subject to Search Console privacy filtering. The visible Iraq rows showed 32 impressions and no clicks, but this is not the full country total. Country-specific demand and Google search volume for the entire 165-term bank remain unverified. vidIQ numbers in the map are YouTube estimates and must not be reported as Google search volume.
+
+### Technical validation on the staged site snapshot
+- HTML pages audited: 89.
+- Exactly one H1 per page: 89/89.
+- Missing title/description/canonical: 0; duplicate titles: 0; duplicate canonical URLs: 0.
+- Missing required Open Graph fields: 0; missing checked Twitter fields: 0.
+- JSON-LD parse errors: 0.
+- Images with missing alt: 0.
+- Internal HTML links checked: 2,739 valid; 0 broken.
+- Sitemap XML entries: 89; all 25 edited page URLs present and dated `2026-12-16`.
+- The site is a static HTML repository; no root `package.json` was found in the repository tree, so npm build/lint/TypeScript commands are not defined by the visible project setup. The checks above are HTML/JSON-LD/link/Sitemap validations, not a claim that an npm build was run.
+
+### Indexing and limitations
+- At the time of inspection, `/flight-booking-from-iraq` was `URL is unknown to Google`; this needs a new inspection/indexing request after the updated deployment is live.
+- `/hotels-near-shrine-comparison` was indexed but its last crawl was 2026-11-13; request a fresh crawl after deployment.
+- These changes improve relevance, structure and CTR opportunities; they do not guarantee position 1. Ranking requires ongoing measurement, user response, authority, relevant external mentions/links and competitor/SERP review.
+- Vercel project/deployment detail access was not independently verified in this workflow because the connected Vercel account returned an access/scope error. A GitHub commit or status alone must not be described as proof of Production deployment.
